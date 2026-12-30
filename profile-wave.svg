@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250">
-<title>Satyam Shah — Machine Learning and Computer Vision</title>
+<title>Satyam Shah — Machine Learning, Computer Vision, NLP, Generative AI and RAG</title>
 <style>
 @media (prefers-reduced-motion: no-preference) {
   .signal {stroke-dasharray: 55 845; animation: travel 7s linear infinite}
@@ -11,7 +11,7 @@
 <linearGradient id="wave"><stop stop-color="#69fff0" stop-opacity="0"/><stop offset=".36" stop-color="#55f6ef"/><stop offset="1" stop-color="#a993ff"/></linearGradient>
 </defs>
 <rect width="1000" height="250" rx="18" fill="url(#bg)"/>
-<g stroke="url(#wave)" fill="none" stroke-width="1.35">
+<g transform="translate(430 0) scale(.57 1)"><g stroke="url(#wave)" fill="none" stroke-width="1.35">
 <path d="M390 231 C560 235 602 -165 760 96 S943 206 1040 43"/>
 <path d="M390 229 C560 230 602 -152 760 99 S943 198 1040 47"/>
 <path d="M390 227 C560 225 602 -139 760 102 S943 190 1040 51"/>
@@ -54,8 +54,9 @@
 <path class="signal" pathLength="900" style="animation-delay:-4.199999999999999s" d="M390 181 C560 110 602 160 760 171 S943 6 1040 143"/>
 <path class="signal" pathLength="900" style="animation-delay:-5.6s" d="M390 165 C560 70 602 264 760 195 S943 -58 1040 175"/>
 </g>
+</g>
 <g font-family="Verdana, sans-serif">
 <text x="54" y="63" font-family="monospace" font-size="17" letter-spacing="3" fill="#62eee3">@SATYAMS8092</text>
 <text x="50" y="143" font-size="68" font-weight="bold" letter-spacing="-3" fill="#ffffff">Satyam Shah</text>
-<text x="54" y="192" font-size="21" fill="#c5d9ff">Machine learning · Computer vision · NLP</text>
+<text x="54" y="192" font-size="20" fill="#c5d9ff">Machine learning · Computer vision · NLP · Generative AI · RAG</text>
 </g></svg>
