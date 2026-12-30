@@ -1,4 +1,4 @@
-<img width="100%" src="./profile-wave.svg" alt="Satyam Shah · Machine learning, computer vision and NLP">
+<img width="100%" src="./profile-wave.svg" alt="Satyam Shah · Machine learning, Gen AI, Agentic Al and NLP">
 
 <h2 align="center">Hey, I'm Satyam 👋</h2>
 <p align="center">I build AI tools for reading documents, understanding video and making sense of language.</p>
