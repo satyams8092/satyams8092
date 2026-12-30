@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250">
+<title>Satyam Shah — Machine Learning and Computer Vision</title>
+<defs>
+<linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#091425"/><stop offset="1" stop-color="#182455"/></linearGradient>
+<linearGradient id="wave"><stop stop-color="#69fff0" stop-opacity="0"/><stop offset=".36" stop-color="#55f6ef"/><stop offset="1" stop-color="#a993ff"/></linearGradient>
+</defs>
+<rect width="1000" height="250" rx="18" fill="url(#bg)"/>
+<g stroke="url(#wave)" fill="none" stroke-width="1.35">
+<path d="M390 231 C560 235 602 -165 760 96 S943 206 1040 43"/>
+<path d="M390 229 C560 230 602 -152 760 99 S943 198 1040 47"/>
+<path d="M390 227 C560 225 602 -139 760 102 S943 190 1040 51"/>
+<path d="M390 225 C560 220 602 -126 760 105 S943 182 1040 55"/>
+<path d="M390 223 C560 215 602 -113 760 108 S943 174 1040 59"/>
+<path d="M390 221 C560 210 602 -100 760 111 S943 166 1040 63"/>
+<path d="M390 219 C560 205 602 -87 760 114 S943 158 1040 67"/>
+<path d="M390 217 C560 200 602 -74 760 117 S943 150 1040 71"/>
+<path d="M390 215 C560 195 602 -61 760 120 S943 142 1040 75"/>
+<path d="M390 213 C560 190 602 -48 760 123 S943 134 1040 79"/>
+<path d="M390 211 C560 185 602 -35 760 126 S943 126 1040 83"/>
+<path d="M390 209 C560 180 602 -22 760 129 S943 118 1040 87"/>
+<path d="M390 207 C560 175 602 -9 760 132 S943 110 1040 91"/>
+<path d="M390 205 C560 170 602 4 760 135 S943 102 1040 95"/>
+<path d="M390 203 C560 165 602 17 760 138 S943 94 1040 99"/>
+<path d="M390 201 C560 160 602 30 760 141 S943 86 1040 103"/>
+<path d="M390 199 C560 155 602 43 760 144 S943 78 1040 107"/>
+<path d="M390 197 C560 150 602 56 760 147 S943 70 1040 111"/>
+<path d="M390 195 C560 145 602 69 760 150 S943 62 1040 115"/>
+<path d="M390 193 C560 140 602 82 760 153 S943 54 1040 119"/>
+<path d="M390 191 C560 135 602 95 760 156 S943 46 1040 123"/>
+<path d="M390 189 C560 130 602 108 760 159 S943 38 1040 127"/>
+<path d="M390 187 C560 125 602 121 760 162 S943 30 1040 131"/>
+<path d="M390 185 C560 120 602 134 760 165 S943 22 1040 135"/>
+<path d="M390 183 C560 115 602 147 760 168 S943 14 1040 139"/>
+<path d="M390 181 C560 110 602 160 760 171 S943 6 1040 143"/>
+<path d="M390 179 C560 105 602 173 760 174 S943 -2 1040 147"/>
+<path d="M390 177 C560 100 602 186 760 177 S943 -10 1040 151"/>
+<path d="M390 175 C560 95 602 199 760 180 S943 -18 1040 155"/>
+<path d="M390 173 C560 90 602 212 760 183 S943 -26 1040 159"/>
+<path d="M390 171 C560 85 602 225 760 186 S943 -34 1040 163"/>
+<path d="M390 169 C560 80 602 238 760 189 S943 -42 1040 167"/>
+<path d="M390 167 C560 75 602 251 760 192 S943 -50 1040 171"/>
+<path d="M390 165 C560 70 602 264 760 195 S943 -58 1040 175"/>
+</g>
+<g font-family="Verdana, sans-serif">
+<text x="54" y="63" font-family="monospace" font-size="17" letter-spacing="3" fill="#62eee3">@SATYAMS8092</text>
+<text x="50" y="143" font-size="68" font-weight="bold" letter-spacing="-3" fill="#ffffff">Satyam Shah</text>
+<text x="54" y="192" font-size="21" fill="#c5d9ff">Machine learning · Computer vision · NLP</text>
+</g></svg>
